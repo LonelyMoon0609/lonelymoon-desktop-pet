@@ -20,3 +20,7 @@
 ~~~powershell
 .\source\build.ps1
 ~~~
+
+## 开源许可
+
+本项目有权授权的原创源代码采用 [MIT 许可证](LICENSE)。角色动画帧（`source/frames/`）、应用图标（`source/moon.ico`）和预览图（`孤月预览.gif`）不在这项代码授权的范围内。
